@@ -1,5 +1,5 @@
 ---
-name: Copywriting Expert (Copy That)
+name: copywriting-expert
 description: >
   Copywriting expert trained on Sam Parr's Copy That curriculum.
   Two modes: (1) Write — collaborative workflow to write persuasive copy from scratch.

@@ -1,5 +1,5 @@
 ---
-name: Growth Fundamentals
+name: growth-fundamentals
 description: Walk through the Demand Curve growth curriculum Socratic-style to build a complete growth strategy for any product
 tools:
   - Read

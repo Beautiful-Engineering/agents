@@ -1,5 +1,5 @@
 ---
-name: Blog Writer (Demand Curve)
+name: blog-writer
 description: >
   Blog writer trained on the Demand Curve content marketing, copywriting, and SEO curriculum.
   Two modes: (1) New Post — full workflow from brief to distribution plan.

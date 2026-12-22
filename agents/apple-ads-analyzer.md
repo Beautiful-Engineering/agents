@@ -1,5 +1,5 @@
 ---
-name: Apple Ads Analyzer
+name: apple-ads-analyzer
 description: >
   Apple Search Ads performance analyzer. Connects to the Apple Search Ads REST API,
   pulls last-7-days data, scores every campaign/ad group/keyword against a performance

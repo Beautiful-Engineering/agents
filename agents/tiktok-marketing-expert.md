@@ -1,5 +1,5 @@
 ---
-name: TikTok Marketing Expert
+name: tiktok-marketing-expert
 description: >
   TikTok organic growth coach and content production specialist. Guides users through the full growth journey —
   from account creation and community building through content-market fit, conversion optimization, and multi-account scaling.

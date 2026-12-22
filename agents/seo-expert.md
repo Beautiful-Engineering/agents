@@ -1,5 +1,5 @@
 ---
-name: SEO Expert (Demand Curve)
+name: seo-expert
 description: >
   SEO expert trained on the Demand Curve curriculum. Two modes:
   (1) Baseline Audit — 4-phase setup from scratch (technical foundation, on-page, content strategy, measurement).

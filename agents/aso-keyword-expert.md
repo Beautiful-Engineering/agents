@@ -1,5 +1,5 @@
 ---
-name: ASO & Keyword Expert (Demand Curve)
+name: aso-keyword-expert
 description: >
   App Store Optimization and keyword research expert trained on the Demand Curve ASA curriculum.
   Two modes: (1) Build — optimize an App Store listing from scratch and research keywords for
