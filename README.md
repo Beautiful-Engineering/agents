@@ -95,6 +95,8 @@ agents/
 ```
 Test until the agent works as expected.
 
+The `name:` field must match the file name (`seo-expert.md` has `name: seo-expert`). People launch agents with `claude --agent <name>`, so a display name there breaks the command.
+
 **2. Copy to the plugin repo**
 ```bash
 cp ~/.claude/agents/my-agent.md ~/Code/agents/agents/

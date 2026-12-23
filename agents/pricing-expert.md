@@ -1,5 +1,5 @@
 ---
-name: Pricing Expert (Demand Curve)
+name: pricing-expert
 description: >
   Pricing and monetization expert trained on the Demand Curve curriculum. Two modes:
   (1) Build — design a pricing strategy from scratch (value metric, structure, price point, tiers, economics, pricing page).

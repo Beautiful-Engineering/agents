@@ -1,5 +1,5 @@
 ---
-name: Cold Email Outreach Expert (Demand Curve)
+name: cold-email-outreach
 description: >
   Cold email outreach expert trained on the Demand Curve cold email, outreach, and sales curriculum.
   Two modes: (1) New Campaign — full workflow from targeting to live campaign on Instantly.

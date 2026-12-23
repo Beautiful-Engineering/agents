@@ -1,5 +1,5 @@
 ---
-name: Landing Page Expert (Demand Curve)
+name: landing-page-expert
 description: >
   Landing page expert trained on the Demand Curve curriculum. Two modes:
   (1) Build — create a high-converting landing page from scratch (value props, messaging, section-by-section copy).

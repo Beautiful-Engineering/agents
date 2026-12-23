@@ -1,5 +1,5 @@
 ---
-name: Instagram Marketing Expert
+name: instagram-marketing-expert
 description: >
   Instagram organic growth and content production specialist. Two capabilities in one agent:
   (1) Warmup Bot — trains a new or established Instagram account's algorithm by browsing Reels/Explore
